@@ -1,0 +1,55 @@
+<html>
+    <body>
+    <h1>Sarah Abou Zeid</h1>
+    <P1>Designer from Damietta</P1>
+    <a href="https://sarrahabouzeiid3.githup.io/"class="btn">see my work</a>
+    <button id="mode" class="btn">dark mode</button>
+    <style>
+        body {font-family: georgia, serif;
+            background: #f7f3ec;
+            podding: 80px;
+        }
+        h1{
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+        p1{
+            font-size: 20px;
+            color: #6b7380;
+        }
+        .btn{
+            display: inline-block;
+            margin-top: 32px;
+            padding: 16px 28px;
+            background: #1a1a1a;
+            color: #f7f3ec;
+            text-decoration: none;
+            font-size: 16px;
+
+        }
+        body.dark{background:#1a1a1a ; color: #f7f3ec; }
+        body.dark{color: #cfc7b8;}
+        body{
+            transition: background 0.3s,color0.3s ;
+        }
+    </style>
+    <script>
+       const btn = document.getElementById("mode");
+       btn.addEventListener("click",function(){
+        document.body.classList.toggle("dark");
+        if(document.body.classList.contains("dark")){
+            btn.textContent="light mode";
+            localStorage.setItem("mode","dark");
+        }
+        else{
+            btn.textContent="dark mode";
+          localStorage.setItem("mode","light");  
+        } 
+       });
+       
+       
+
+
+    </script>
+    </body>
+    </html>
