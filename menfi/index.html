@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MENFI · أناقة إيطالية، أصل مصري</title>
+<meta name="description" content="MENFI, a fashion house with Italian tailoring and Cairo roots. A fictional brand, designed by Sarah Abou Zeid as a portfolio project.">
+<meta name="theme-color" content="#80011F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Amiri:wght@400;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --burgundy:#80011F; --beige:#DAC8B0; --navy:#19196F; --gold:#BAB86D;
+    --paper:#FAF3EA; --ink:#2A1A16; --muted:#6E5A50; --hair:rgba(42,26,22,.16);
+    --serif:'Playfair Display',Georgia,serif; --arabic:'Amiri',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--arabic);line-height:1.8;font-size:17px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);direction:ltr;text-align:left;margin:0 0 18px}
+
+  /* hero */
+  .hero{background:var(--burgundy);color:var(--beige);padding:96px 0 104px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:24px;border:1px solid rgba(186,184,109,.45);pointer-events:none}
+  .hero .eyebrow{color:rgba(218,200,176,.72);text-align:center;letter-spacing:.3em}
+  .wordmark{font-family:var(--serif);font-weight:500;font-size:clamp(56px,12vw,132px);line-height:.95;letter-spacing:.06em;margin:0;text-align:center;direction:ltr;color:var(--gold)}
+  .tagline{font-family:var(--serif);font-size:clamp(11px,1.6vw,15px);letter-spacing:.42em;text-transform:uppercase;text-align:center;direction:ltr;color:var(--beige);margin:18px 0 0}
+  .hero-ar{font-size:clamp(20px,3vw,30px);text-align:center;margin:44px 0 0;color:var(--beige)}
+  .hero-note{font-family:var(--sans);direction:ltr;text-align:center;font-size:13px;line-height:1.7;color:rgba(218,200,176,.78);max-width:52ch;margin:22px auto 0}
+
+  section{padding:80px 0}
+  .section-head{display:flex;align-items:baseline;gap:14px;margin:0 0 34px;border-bottom:1px solid var(--hair);padding-bottom:16px}
+  .num{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--muted)}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(22px,3vw,30px);margin:0;direction:ltr}
+  h2 .ar{font-family:var(--arabic);font-weight:700;direction:rtl}
+
+  .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+  .col h3{font-family:var(--arabic);font-weight:700;font-size:19px;margin:0 0 8px}
+  .col p{margin:0;font-size:16px;color:#3B2A24}
+  .col .n{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--burgundy);display:block;margin-bottom:8px;direction:ltr;text-align:left}
+
+  /* palette */
+  .palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .sw{border:1px solid var(--hair)}
+  .sw .chip{height:120px}
+  .sw .meta{padding:10px 12px;font-family:var(--sans);font-size:12px;direction:ltr;text-align:left}
+  .sw .meta b{display:block;font-weight:500;letter-spacing:.04em}
+  .sw .meta span{color:var(--muted);font-family:ui-monospace,Menlo,monospace;font-size:11px}
+  .palette-note{margin:22px 0 0;font-size:15px;color:var(--muted);max-width:60ch}
+
+  /* posts */
+  .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+  .post figure{margin:0}
+  .post img{width:100%;height:auto;border:1px solid var(--hair);background:var(--beige)}
+  .post figcaption{margin-top:12px;font-family:var(--sans);font-size:12px;direction:ltr;text-align:left;color:var(--muted);line-height:1.7}
+  .post figcaption b{display:block;color:var(--ink);font-weight:500;letter-spacing:.12em;font-size:11px;text-transform:uppercase;margin-bottom:4px}
+
+  .band{background:var(--beige)}
+  .band .cols p{color:#3B2A24}
+
+  footer{background:var(--navy);color:var(--beige);padding:56px 0;font-family:var(--sans);direction:ltr;text-align:left;font-size:13px;line-height:1.9}
+  footer a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(186,184,109,.4)}
+  footer p{margin:0 0 8px;max-width:70ch}
+  footer .small{color:rgba(218,200,176,.72);font-size:12px}
+
+  @media (max-width:820px){
+    .wrap{padding:0 20px}
+    .hero{padding:64px 0 72px}
+    section{padding:56px 0}
+    .cols{grid-template-columns:minmax(0,1fr);gap:26px}
+    .palette{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .posts{grid-template-columns:minmax(0,1fr);gap:34px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Concept brand · fashion · Cairo</p>
+    <h1 class="wordmark">MENFI</h1>
+    <p class="tagline">Nato al Cairo</p>
+    <p class="hero-ar">أناقة إيطالية، أصل مصري.</p>
+    <p class="hero-note">A fashion house with Italian tailoring and Cairo roots. The lotus in the logo carries four hieroglyphs that spell the brand name, and the name itself is Memphis, the old capital.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="num">01</span><h2><span class="ar">الفكرة</span></h2></div>
+    <div class="cols">
+      <div class="col">
+        <span class="n">01</span>
+        <h3>أناقة إيطالية كلاسيكية</h3>
+        <p>قصّات هادية، أقمشة ثقيلة، وتفاصيل قديمة الطراز. كلاسيك من غير ضجيج، وملابس بتعيش سنين.</p>
+      </div>
+      <div class="col">
+        <span class="n">02</span>
+        <h3>أصل مصري</h3>
+        <p>البراند مولود في القاهرة، واسمه إيطالي — <span dir="ltr" style="font-family:var(--serif)">Nato al Cairo</span>: اتولد في القاهرة.</p>
+      </div>
+      <div class="col">
+        <span class="n">03</span>
+        <h3>علامة اللوتس</h3>
+        <p>زهرة اللوتس هي اللوجو. جواها أربع علامات هيروغليفية بتتقرأ صوتيًا: MENFI.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><span class="num">02</span><h2>Colour system</h2></div>
+    <div class="palette">
+      <div class="sw"><div class="chip" style="background:#80011F"></div><div class="meta"><b>Burgundy</b><span>#80011F</span></div></div>
+      <div class="sw"><div class="chip" style="background:#DAC8B0"></div><div class="meta"><b>Beige</b><span>#DAC8B0</span></div></div>
+      <div class="sw"><div class="chip" style="background:#19196F"></div><div class="meta"><b>Midnight navy</b><span>#19196F</span></div></div>
+      <div class="sw"><div class="chip" style="background:#BAB86D"></div><div class="meta"><b>Gold</b><span>#BAB86D</span></div></div>
+    </div>
+    <p class="palette-note">اللوجو بيشتغل على الخلفيتين من غير أي تعديل: دهبي على النبيتي، ونبيتي على البيج. والنبيتي هو اللون الأساسي، والبيج والكحلي بيدوروا حواليه.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><span class="num">03</span><h2>Typography</h2></div>
+    <div class="cols">
+      <div class="col">
+        <span class="n">LATIN</span>
+        <h3 style="font-family:var(--serif);direction:ltr;text-align:left">Playfair Display</h3>
+        <p>للعناوين الإنجليزية والوردمارك: سيرِف عالي التباين، بيقرا فخم من غير تكلّف.</p>
+      </div>
+      <div class="col">
+        <span class="n">ARABIC</span>
+        <h3>Amiri</h3>
+        <p>للكابشن والكلام العربي: خط نسخي هادي، بيدي نفس إحساس الكلاسيك اللي البراند عايش عليه.</p>
+      </div>
+      <div class="col">
+        <span class="n">RHYTHM</span>
+        <h3>إيقاع واحد</h3>
+        <p>عنوان كبير، سطر واحد صغير تحته، وبعدين الزجاجة أو القطعة. نفس الترتيب في كل بوست عشان السلسلة تبان واحدة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="num">04</span><h2><span class="ar">الحملة</span></h2></div>
+    <div class="posts">
+      <div class="post"><figure>
+        <img src="post-01.jpg" alt="MENFI post 01: CLASSIC is not just a fashion, it is a way of life, with the navy shirt and the lotus logo." width="1200" height="1200" loading="lazy">
+        <figcaption><b>Post 01 · CLASSIC</b>تعرّف بالبراند. الهدف: الحفظ والمشاركة.</figcaption>
+      </figure></div>
+      <div class="post"><figure>
+        <img src="post-02.jpg" alt="MENFI post 02: ONE TROUSER, EVERY SHIRT YOU OWN." width="1200" height="1200" loading="lazy">
+        <figcaption><b>Post 02 · ONE TROUSER</b>قطعة واحدة، كل قمصانك. الهدف: الوصول والمشاهدة الكاملة.</figcaption>
+      </figure></div>
+      <div class="post"><figure>
+        <img src="post-03.jpg" alt="MENFI post 03: WHICH ONE IS YOU?." width="1200" height="1200" loading="lazy">
+        <figcaption><b>Post 03 · WHICH ONE IS YOU</b>إنتي مين فيهم؟ الهدف: التفاعل والحفظ.</figcaption>
+      </figure></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>MENFI</strong> is a fictional brand, designed and art-directed by Sarah Abou Zeid as a portfolio project. The products, prices and posts are illustrative; nothing here is for sale.</p>
+    <p class="small">Back to the portfolio: <a href="https://sarrahabouzeiid3.github.io/">sarrahabouzeiid3.github.io</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
