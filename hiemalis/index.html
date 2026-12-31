@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIEMALIS · winter skincare</title>
+<meta name="description" content="HIEMALIS, a winter skincare brand for skin that lives indoors. A fictional brand, designed by Sarah Abou Zeid as a portfolio project.">
+<meta name="theme-color" content="#2C3340">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2C3340; --green:#4CBC74; --evergreen:#2E7D57; --mauve:#D2BDC5; --pink:#D9B3BC;
+    --cream:#FAF7F2; --muted:#6B6E77; --hair:rgba(44,51,64,.16);
+    --sans:'Jost',system-ui,sans-serif; --serif:'Playfair Display',Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.7;font-size:17px;font-weight:300}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+
+  .hero{background:var(--mauve);padding:96px 0 104px;text-align:center}
+  .hero .eyebrow{color:rgba(44,51,64,.62)}
+  .wordmark{font-family:var(--sans);font-weight:400;font-size:clamp(52px,11vw,124px);line-height:.92;letter-spacing:.02em;margin:0;color:#3E4652}
+  .wordmark .i{color:var(--evergreen)}
+  .tagline{font-family:var(--serif);font-size:clamp(11px,1.6vw,15px);letter-spacing:.44em;text-transform:uppercase;margin:20px 0 0;color:#3E4652}
+  .hero p.lead{max-width:52ch;margin:40px auto 0;font-size:17px;color:#3B414C;line-height:1.75}
+
+  section{padding:80px 0}
+  .section-head{display:flex;align-items:baseline;gap:14px;margin:0 0 34px;border-bottom:1px solid var(--hair);padding-bottom:16px}
+  .num{font-size:11px;letter-spacing:.2em;color:var(--muted)}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(22px,3vw,30px);margin:0}
+
+  .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+  .col .n{font-size:10px;letter-spacing:.2em;color:var(--evergreen);display:block;margin-bottom:8px}
+  .col h3{font-weight:500;font-size:18px;margin:0 0 8px;letter-spacing:.01em}
+  .col p{margin:0;font-size:16px;color:#40464F}
+
+  .palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+  .sw{border:1px solid var(--hair);background:#fff}
+  .sw .chip{height:110px}
+  .sw .meta{padding:10px 12px;font-size:12px}
+  .sw .meta b{display:block;font-weight:500}
+  .sw .meta span{color:var(--muted);font-family:ui-monospace,Menlo,monospace;font-size:11px}
+  .palette-note{margin:22px 0 0;font-size:15px;color:var(--muted);max-width:62ch}
+
+  .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+  .post figure{margin:0}
+  .post img{width:100%;height:auto;border:1px solid var(--hair)}
+  .post figcaption{margin-top:12px;font-size:13px;color:var(--muted);line-height:1.65}
+  .post figcaption b{display:block;color:var(--ink);font-weight:500;letter-spacing:.12em;font-size:11px;text-transform:uppercase;margin-bottom:4px}
+
+  .band{background:#EFE8E4}
+  footer{background:var(--ink);color:var(--cream);padding:56px 0;font-size:13px;line-height:1.9}
+  footer a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(76,188,116,.4)}
+  footer p{margin:0 0 8px;max-width:70ch}
+  footer .small{color:rgba(250,247,242,.7);font-size:12px}
+
+  @media (max-width:820px){
+    .wrap{padding:0 20px}
+    .hero{padding:64px 0 72px}
+    section{padding:56px 0}
+    .cols{grid-template-columns:minmax(0,1fr);gap:26px}
+    .palette{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .posts{grid-template-columns:minmax(0,1fr);gap:34px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Concept brand · skincare · winter</p>
+    <h1 class="wordmark">H<span class="i">I</span>EMALIS</h1>
+    <p class="tagline">Winter skincare</p>
+    <p class="lead">For skin that lives indoors. Dark grounds, generous white space, thin rules, and one text colour per post: the opposite of the warm, classic MENFI page.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="num">01</span><h2>The idea</h2></div>
+    <div class="cols">
+      <div class="col">
+        <span class="n">01</span>
+        <h3>Winter, handled</h3>
+        <p>Heating, cold wind and hot showers pull water out of skin. The brand sells one answer: a barrier balm that seals it back in.</p>
+      </div>
+      <div class="col">
+        <span class="n">02</span>
+        <h3>The name</h3>
+        <p>HIEMALIS comes from hiemal, wintry. The dropper bottle in the wordmark stands in for the I, so the logo is also the product.</p>
+      </div>
+      <div class="col">
+        <span class="n">03</span>
+        <h3>Two typefaces, on purpose</h3>
+        <p>A sans (Jost) for the name, a serif (Playfair Display) for "winter skincare". The mix is the identity: clean, then soft.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><span class="num">02</span><h2>Colour system</h2></div>
+    <div class="palette">
+      <div class="sw"><div class="chip" style="background:#4CBC74"></div><div class="meta"><b>Green</b><span>#4CBC74</span></div></div>
+      <div class="sw"><div class="chip" style="background:#2E7D57"></div><div class="meta"><b>Evergreen</b><span>#2E7D57</span></div></div>
+      <div class="sw"><div class="chip" style="background:#D2BDC5"></div><div class="meta"><b>Mauve</b><span>#D2BDC5</span></div></div>
+      <div class="sw"><div class="chip" style="background:#D9B3BC"></div><div class="meta"><b>Pink</b><span>#D9B3BC</span></div></div>
+      <div class="sw"><div class="chip" style="background:#2C3340"></div><div class="meta"><b>Ink</b><span>#2C3340</span></div></div>
+    </div>
+    <p class="palette-note">One palette, three grounds: cream for the light post, ink for the educational one, evergreen for the ritual. The light green read too summery on the dark post, so it was darkened to evergreen.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><span class="num">03</span><h2>The series</h2></div>
+    <div class="cols">
+      <div class="col">
+        <span class="n">01</span>
+        <h3>Product</h3>
+        <p>WINTER, HANDLED: the balm, its size, and one line. The first post introduces the product and the idea together.</p>
+      </div>
+      <div class="col">
+        <span class="n">02</span>
+        <h3>Problem</h3>
+        <p>3 REASONS SKIN HATES WINTER: the three causes, numbered, in the same order as the ritual that follows.</p>
+      </div>
+      <div class="col">
+        <span class="n">03</span>
+        <h3>Ritual</h3>
+        <p>THE WINTER RITUAL: cleanse, seal while damp, repeat at night. The series closes on the product again.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="num">04</span><h2>The posts</h2></div>
+    <div class="posts">
+      <div class="post"><figure>
+        <img src="post-01.jpg" alt="HIEMALIS post 01: WINTER, HANDLED, barrier balm for skin that lives indoors, on mauve." width="1200" height="960" loading="lazy">
+        <figcaption><b>Post 01 · Winter, handled</b>Barrier balm, 50 ml. Introduces the product and the promise in one line.</figcaption>
+      </figure></div>
+      <div class="post"><figure>
+        <img src="post-02.jpg" alt="HIEMALIS post 02: 3 reasons skin hates winter, on a dark ground." width="1200" height="1045" loading="lazy">
+        <figcaption><b>Post 02 · 3 reasons</b>The problem, before the product: heating, cold wind, hot showers.</figcaption>
+      </figure></div>
+      <div class="post"><figure>
+        <img src="post-03.jpg" alt="HIEMALIS post 03: the winter ritual, on evergreen." width="1200" height="1045" loading="lazy">
+        <figcaption><b>Post 03 · The winter ritual</b>Clean, seal while damp, repeat at night, and the series closes on the bottle.</figcaption>
+      </figure></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>HIEMALIS</strong> is a fictional brand, designed and art-directed by Sarah Abou Zeid as a portfolio project. The product, the figures and the claims are illustrative; nothing here is for sale.</p>
+    <p class="small">Back to the portfolio: <a href="https://sarrahabouzeiid3.github.io/">sarrahabouzeiid3.github.io</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
